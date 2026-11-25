@@ -1,0 +1,143 @@
+{
+  "accuracy": 0.9130434782608695,
+  "details": [
+    {
+      "case_id": "E01",
+      "gold": "F1",
+      "pred": "F1",
+      "ok": true
+    },
+    {
+      "case_id": "E02",
+      "gold": "F8",
+      "pred": "F5",
+      "ok": false
+    },
+    {
+      "case_id": "E03",
+      "gold": "F3",
+      "pred": "F3",
+      "ok": true
+    },
+    {
+      "case_id": "E04",
+      "gold": "F7",
+      "pred": "F7",
+      "ok": true
+    },
+    {
+      "case_id": "E05",
+      "gold": "F2",
+      "pred": "F2",
+      "ok": true
+    },
+    {
+      "case_id": "E06",
+      "gold": "F6",
+      "pred": "F6",
+      "ok": true
+    },
+    {
+      "case_id": "E07",
+      "gold": "F4",
+      "pred": "F4",
+      "ok": true
+    },
+    {
+      "case_id": "E08",
+      "gold": "F5",
+      "pred": "F5",
+      "ok": true
+    },
+    {
+      "case_id": "E09",
+      "gold": "F3",
+      "pred": "F3",
+      "ok": true
+    },
+    {
+      "case_id": "E10",
+      "gold": "F4",
+      "pred": "F4",
+      "ok": true
+    },
+    {
+      "case_id": "E11",
+      "gold": "F8",
+      "pred": "F8",
+      "ok": true
+    },
+    {
+      "case_id": "E12",
+      "gold": "F1",
+      "pred": "F1",
+      "ok": true
+    },
+    {
+      "case_id": "E13",
+      "gold": "F5",
+      "pred": "F5",
+      "ok": true
+    },
+    {
+      "case_id": "E14",
+      "gold": "F3",
+      "pred": "F3",
+      "ok": true
+    },
+    {
+      "case_id": "E15",
+      "gold": "F7",
+      "pred": "F7",
+      "ok": true
+    },
+    {
+      "case_id": "E16",
+      "gold": "F5",
+      "pred": "F5",
+      "ok": true
+    },
+    {
+      "case_id": "E17",
+      "gold": "F5",
+      "pred": "F5",
+      "ok": true
+    },
+    {
+      "case_id": "E18",
+      "gold": "F6",
+      "pred": "F3",
+      "ok": false
+    },
+    {
+      "case_id": "E19",
+      "gold": "F6",
+      "pred": "F6",
+      "ok": true
+    },
+    {
+      "case_id": "E20",
+      "gold": "F8",
+      "pred": "F8",
+      "ok": true
+    },
+    {
+      "case_id": "E28",
+      "gold": "F1",
+      "pred": "F1",
+      "ok": true
+    },
+    {
+      "case_id": "E29",
+      "gold": "F3",
+      "pred": "F3",
+      "ok": true
+    },
+    {
+      "case_id": "E30",
+      "gold": "F4",
+      "pred": "F4",
+      "ok": true
+    }
+  ]
+}
