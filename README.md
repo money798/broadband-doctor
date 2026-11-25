@@ -64,7 +64,7 @@ copy .env.example .env
 # 编辑 .env，填 LLM_API_KEY / LLM_BASE_URL / LLM_MODEL
 
 # 3. 命令行体验
-python run.py "家里移动100兆，晚上八点看视频一直转圈，所有设备都这样，测速只有30兆"
+python run.py "家里移动1000兆，晚上八点看视频一直转圈，所有设备都这样，测速只有200兆"
 python run.py --demo E02          # 跑评测集里的样本
 python run.py --demo E25          # 安全拒答演示
 
