@@ -1,0 +1,25 @@
+{
+  "note": "带宽需求为经验估算，用于判断'套餐是否够用'，不是运营商测速标准。实际体验还受 WiFi、网口、服务器端影响。",
+  "plans": [
+    {"name": "100M", "down_mbps": 100, "up_mbps": 20, "suitable": "1-2 人，1080p 视频，轻度上网"},
+    {"name": "300M", "down_mbps": 300, "up_mbps": 30, "suitable": "3 人，多设备，1080p/部分 4K"},
+    {"name": "500M", "down_mbps": 500, "up_mbps": 50, "suitable": "3-4 人，4K 视频 + 网课 + 游戏"},
+    {"name": "1000M", "down_mbps": 1000, "up_mbps": 50, "suitable": "4 人以上，多路 4K、云盘、直播"}
+  ],
+  "activities": [
+    {"name": "1080p 视频", "mbps_per_stream": 8, "latency_sensitive": false},
+    {"name": "4K 视频", "mbps_per_stream": 25, "latency_sensitive": false},
+    {"name": "视频会议", "mbps_per_stream": 4, "latency_sensitive": true},
+    {"name": "网课", "mbps_per_stream": 5, "latency_sensitive": true},
+    {"name": "在线游戏", "mbps_per_stream": 10, "latency_sensitive": true},
+    {"name": "云盘/下载", "mbps_per_stream": 50, "latency_sensitive": false},
+    {"name": "直播推流", "mbps_per_stream": 20, "latency_sensitive": true},
+    {"name": "智能家居", "mbps_per_stream": 1, "latency_sensitive": false}
+  ],
+  "device_overhead_mbps": 2,
+  "wifi_efficiency": {
+    "5G": 0.7,
+    "2.4G": 0.4,
+    "有线": 0.95
+  }
+}

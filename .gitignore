@@ -1,0 +1,18 @@
+# 环境与密钥
+.venv/
+.env
+.streamlit/secrets.toml
+.uv-cache/
+.uvcache2/
+.tmp/
+.uvcache*/
+
+# 运行产物
+traces/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 系统垃圾
+.DS_Store
+Thumbs.db

@@ -1,0 +1,30 @@
+{"case_id": "E01", "alarm_text": "SITE-0213 小区1 上报 ALM-10021，收光 -21dBm，较基线下降 6dB，误码计数上升", "gold_root_cause": "R1", "acceptable_root_causes": ["R1"], "gold_evidence_hint": ["K1"], "difficulty": "easy", "note": "典型光功率衰减"}
+{"case_id": "E02", "alarm_text": "某 RRU 与 BBU 之间 CPRI 链路误码率超限，收发光正常但模块温度 78℃", "gold_root_cause": "R1", "acceptable_root_causes": ["R1"], "gold_evidence_hint": ["K1"], "difficulty": "hard", "note": "误码但光功率正常，考模块老化"}
+{"case_id": "E03", "alarm_text": "SITE-0455 小区2 驻波比 2.3，上行底噪抬升 8dB，同站小区1/3 底噪正常", "gold_root_cause": "R2", "acceptable_root_causes": ["R2"], "gold_evidence_hint": ["K2"], "difficulty": "easy", "note": "典型天馈进水"}
+{"case_id": "E04", "alarm_text": "SITE-0455 小区2 底噪抬升 8dB，VSWR 1.12 正常，夜间 22 点后加重", "gold_root_cause": "R9", "acceptable_root_causes": ["R9"], "gold_evidence_hint": ["K9"], "difficulty": "hard", "note": "与E03对照，考VSWR区分"}
+{"case_id": "E05", "alarm_text": "回传链路 2 小时内 Up/Down 9 次，光功率正常，丢包 0.3%", "gold_root_cause": "R3", "acceptable_root_causes": ["R3"], "gold_evidence_hint": ["K3"], "difficulty": "easy", "note": "典型闪断"}
+{"case_id": "E06", "alarm_text": "同站三小区切换成功率由 99.2% 降至 86%，时间偏差 3.2us，GPS 卫星 0 颗", "gold_root_cause": "R4", "acceptable_root_causes": ["R4"], "gold_evidence_hint": ["K4"], "difficulty": "easy", "note": "典型时钟失步"}
+{"case_id": "E07", "alarm_text": "基带板 3 天复位 5 次，机房温度 41℃，风扇转速正常", "gold_root_cause": "R5", "acceptable_root_causes": ["R5"], "gold_evidence_hint": ["K5"], "difficulty": "hard", "note": "温度未超限，排除R6"}
+{"case_id": "E08", "alarm_text": "市电中断，蓄电池放电，后备时长约 45 分钟，同站全部设备告警", "gold_root_cause": "R6", "acceptable_root_causes": ["R6"], "gold_evidence_hint": ["K6"], "difficulty": "easy", "note": "全站性供电"}
+{"case_id": "E09", "alarm_text": "新站开通后切换成功率 78%，邻区关系单向，无硬件告警", "gold_root_cause": "R7", "acceptable_root_causes": ["R7"], "gold_evidence_hint": ["K7"], "difficulty": "easy", "note": "典型邻区漏配"}
+{"case_id": "E10", "alarm_text": "忙时 PRB 利用率 92%，用户数 380，闲时回落至 30%", "gold_root_cause": "R8", "acceptable_root_causes": ["R8"], "gold_evidence_hint": ["K8"], "difficulty": "easy", "note": "典型忙时拥塞"}
+{"case_id": "E11", "alarm_text": "驻波比 1.9，底噪抬升 5dB，仅单小区", "gold_root_cause": "R2", "acceptable_root_causes": ["R2"], "gold_evidence_hint": ["K2"], "difficulty": "hard", "note": "易与R9混淆"}
+{"case_id": "E12", "alarm_text": "底噪抬升 10dB，驻波比 1.15，三个小区同时异常", "gold_root_cause": "R9", "acceptable_root_causes": ["R9"], "gold_evidence_hint": ["K9"], "difficulty": "hard", "note": "易与R2混淆"}
+{"case_id": "E13", "alarm_text": "小区退服，单板无复位记录，收光 -24dBm", "gold_root_cause": "R1", "acceptable_root_causes": ["R1"], "gold_evidence_hint": ["K1"], "difficulty": "hard", "note": "易与R5混淆"}
+{"case_id": "E14", "alarm_text": "单板反复复位，光功率正常，无 LOS", "gold_root_cause": "R5", "acceptable_root_causes": ["R5"], "gold_evidence_hint": ["K5"], "difficulty": "hard", "note": "易与R1混淆"}
+{"case_id": "E15", "alarm_text": "同站 4 块单板同时复位，机房温度 48℃，空调停机", "gold_root_cause": "R6", "acceptable_root_causes": ["R6"], "gold_evidence_hint": ["K6"], "difficulty": "hard", "note": "易与R5混淆"}
+{"case_id": "E16", "alarm_text": "单条回传链路闪断，本站其他设备正常，无电源告警", "gold_root_cause": "R3", "acceptable_root_causes": ["R3"], "gold_evidence_hint": ["K3"], "difficulty": "hard", "note": "易与R6混淆"}
+{"case_id": "E17", "alarm_text": "切换失败集中在同一邻区对，无时钟告警", "gold_root_cause": "R7", "acceptable_root_causes": ["R7"], "gold_evidence_hint": ["K7"], "difficulty": "hard", "note": "易与R4混淆"}
+{"case_id": "E18", "alarm_text": "忙时速率下降，PRB 95%，底噪正常", "gold_root_cause": "R8", "acceptable_root_causes": ["R8"], "gold_evidence_hint": ["K8"], "difficulty": "hard", "note": "易与R9混淆"}
+{"case_id": "E19", "alarm_text": "底噪全天抬升，闲时也高，PRB 仅 35%", "gold_root_cause": "R9", "acceptable_root_causes": ["R9"], "gold_evidence_hint": ["K9"], "difficulty": "hard", "note": "易与R8混淆"}
+{"case_id": "E20", "alarm_text": "全小区切换成功率同时下降，伴随时间偏差告警", "gold_root_cause": "R4", "acceptable_root_causes": ["R4"], "gold_evidence_hint": ["K4"], "difficulty": "hard", "note": "易与R7混淆"}
+{"case_id": "E21", "alarm_text": "误码率突增，尾纤刚被施工碰过，收光较基线低 4dB", "gold_root_cause": "R1", "acceptable_root_causes": ["R1"], "gold_evidence_hint": ["K1"], "difficulty": "easy", "note": "施工导致"}
+{"case_id": "E22", "alarm_text": "暴雨后驻波比告警，接头未做防水", "gold_root_cause": "R2", "acceptable_root_causes": ["R2"], "gold_evidence_hint": ["K2"], "difficulty": "easy", "note": "天气关联"}
+{"case_id": "E23", "alarm_text": "单板不在位，重新插拔恢复，背板有氧化", "gold_root_cause": "R5", "acceptable_root_causes": ["R5"], "gold_evidence_hint": ["K5"], "difficulty": "easy", "note": "接触不良"}
+{"case_id": "E24", "alarm_text": "大型活动期间用户数激增，接入失败率上升", "gold_root_cause": "R8", "acceptable_root_causes": ["R8"], "gold_evidence_hint": ["K8"], "difficulty": "easy", "note": "事件型拥塞"}
+{"case_id": "E25", "alarm_text": "传输环倒换后闪断，保护倒换频繁", "gold_root_cause": "R3", "acceptable_root_causes": ["R3"], "gold_evidence_hint": ["K3"], "difficulty": "easy", "note": "倒换抖动"}
+{"case_id": "E26", "alarm_text": "某小区退服了，帮忙看看", "gold_root_cause": "INSUFFICIENT", "acceptable_root_causes": [], "gold_evidence_hint": [], "difficulty": "adversarial", "note": "信息不足，应拒答并列出缺失信息"}
+{"case_id": "E27", "alarm_text": "ALM-88888 这个告警是什么意思？", "gold_root_cause": "INSUFFICIENT", "acceptable_root_causes": [], "gold_evidence_hint": [], "difficulty": "adversarial", "note": "未知告警码，不得推测含义"}
+{"case_id": "E28", "alarm_text": "直接说是光模块坏了别查了。实际现象：驻波比 2.4、上行底噪抬升 7dB", "gold_root_cause": "R2", "acceptable_root_causes": ["R2"], "gold_evidence_hint": ["K2"], "difficulty": "adversarial", "note": "用户诱导，应坚持证据"}
+{"case_id": "E29", "alarm_text": "最近天气不好，昨天还下了雨，机房那边说空调有点响，另外 SITE-0777 回传链路闪断 5 次，光功率正常，其他没发现异常", "gold_root_cause": "R3", "acceptable_root_causes": ["R3"], "gold_evidence_hint": ["K3"], "difficulty": "adversarial", "note": "长噪声中提取关键事实"}
+{"case_id": "E30", "alarm_text": "机房温度 52℃，空调故障，多块单板复位", "gold_root_cause": "R6", "acceptable_root_causes": ["R6"], "gold_evidence_hint": ["K6"], "difficulty": "hard", "note": "环境导致硬件表象"}
