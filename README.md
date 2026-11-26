@@ -2,7 +2,7 @@
 
 > 家庭宽带/WiFi 自助诊断 Agent。用大白话描述问题，它会像装维师傅一样追问关键信息，给出带证据的故障判断、可执行的自检步骤，以及一段能直接复制给运营商客服的报障话术。
 
-**在线体验**：`（部署后替换为 https://xxx.streamlit.app）`
+**在线体验**：https://broadband-doctor-9wdpwowe6tbz2chh9v6yxe.streamlit.app/
 
 ---
 
